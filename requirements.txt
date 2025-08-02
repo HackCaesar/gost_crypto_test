@@ -1,0 +1,8 @@
+asn1         # 3.1.0
+asn1crypto   # 1.5.1
+cffi         # 1.17.1
+cryptography # 45.0.5
+gostcrypto   # 1.2.5
+pip          # 25.2
+pycparser    # 2.22
+pygost       # 4.4 
